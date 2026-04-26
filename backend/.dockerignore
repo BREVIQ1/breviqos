@@ -1,0 +1,9 @@
+node_modules
+.env
+.env.*
+coverage
+*.log
+logs.txt
+tests
+*.test.js
+hash*.js
